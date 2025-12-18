@@ -1,0 +1,48 @@
+# === C++ / Compiled Binaries ===
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+
+# === CMake ===
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# === IDEs (CLion / VS Code) ===
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# === Build Directories ===
+build/
+bin/
+out/
+
+# === SQLite ===
+# Ignore the actual database files, but NOT the source code (sqlite3.c)
+*.db
+*.sqlite
+*.sqlite3
+*-journal
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
